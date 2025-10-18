@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from core.config import settings
 from routers import story, job
+from core.rag_pipeline import rag_db
 from db.database import create_tables
 
 create_tables()

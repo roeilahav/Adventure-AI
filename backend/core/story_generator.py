@@ -7,6 +7,7 @@ from langchain_core.output_parsers import PydanticOutputParser
 from core.prompts import STORY_PROMPT
 from models.story import Story, StoryNode
 from core.models import StoryLLMResponse, StoryNodeLLM
+from core.rag_pipeline import rag_db
 from dotenv import load_dotenv
 import os
 
@@ -29,6 +30,14 @@ class StoryGenerator:
         llm = cls._get_llm()
         story_parser = PydanticOutputParser(pydantic_object=StoryLLMResponse)
 
+        rag_prompt = ""
+        if rag_db:
+            docs = rag_db.similarity_search(theme)
+            if docs:
+                rag_prompt = "Incorporate the following themes and ideas into your story:\n\n"
+                for doc in docs:
+                    rag_prompt += f"- {doc.page_content}\n"
+
         prompt = ChatPromptTemplate.from_messages([
             (
                 "system",
@@ -36,7 +45,7 @@ class StoryGenerator:
             ),
             (
                 "human",
-                f"Create the story with this theme: {theme}"
+                f"{rag_prompt}\n\nCreate the story with this theme: {theme}"
             )
         ]).partial(format_instructions=story_parser.get_format_instructions())
 
