@@ -1,17 +1,436 @@
-**Character Archetypes:**
+===========================================
+THEME-BASED STORY GENERATION KNOWLEDGE BASE
+===========================================
 
-*   **The Orphan:** A hero who grew up without parents, destined for greatness. Often possesses a hidden power or a mysterious past. (Examples: Harry Potter, Luke Skywalker)
-*   **The Mentor:** A wise, older figure who guides the hero. Often provides training, advice, and a crucial piece of knowledge. (Examples: Gandalf, Obi-Wan Kenobi)
-*   **The Trickster:** A cunning and mischievous character who disrupts the status quo. Can be an ally or an antagonist, often blurring the lines between good and evil. (Examples: Loki, Jack Sparrow)
+This knowledge base organizes storytelling elements by THEME. When generating a story, the AI will pull relevant content based on the user's theme input.
 
-**Plot Structures:**
+SUGGESTED THEMES FOR USER PROMPTS:
+- High Fantasy
+- Dark Fantasy
+- Cyberpunk
+- Steampunk
+- Space Opera
+- Post-Apocalyptic
+- Mystery/Detective
+- Horror/Gothic
+- Romance
+- Coming of Age
+- Historical Adventure
+- Superhero
+- Time Travel
+- Survival
+- Heist/Crime
+- Mythology
+- Urban Fantasy
+- Military/War
+- Comedy/Satire
+- Psychological Thriller
 
-*   **The Hero's Journey:** A classic narrative pattern where a hero goes on an adventure, wins a decisive victory, and comes home transformed.
-*   **Rags to Riches:** The protagonist starts in a humble position and, through a series of events, achieves wealth, status, or success.
-*   **The Quest:** The hero embarks on a journey to obtain a specific object or reach a particular destination. The focus is on the challenges and obstacles faced along the way.
+===========================================
+THEME: HIGH FANTASY
+===========================================
 
-**Fantasy Settings:**
+SETTING:
+* Medieval kingdoms with castles, villages, and kingdoms at war
+* Enchanted forests with ancient trees, magical creatures, and fairy circles
+* Mountain fortresses where dwarves mine precious gems and forge legendary weapons
+* Elven realms of timeless beauty, hidden in deep woods or high mountains
+* Dark towers where evil sorcerers plot conquest
+* Sacred temples guarding ancient prophecies and holy artifacts
 
-*   **The Enchanted Forest:** A mystical woodland filled with magical creatures, ancient trees, and hidden dangers. Light often struggles against an encroaching darkness.
-*   **The Cyberpunk Metropolis:** A high-tech, futuristic city characterized by towering skyscrapers, neon-lit streets, and a stark division between the powerful elite and the struggling masses.
-*   **The Steampunk Kingdom:** A realm where steam power and intricate clockwork machinery dominate technology. Airships fill the skies, and society is often a mix of Victorian-era elegance and industrial grit.
+CHARACTERS:
+* The Chosen One - An orphan with a hidden royal bloodline or magical destiny
+* The Wise Wizard - Mentor who guides the hero, may sacrifice themselves
+* The Noble Knight - Warrior bound by honor and chivalalry
+* The Elven Archer - Graceful, ancient, connected to nature
+* The Dwarf Warrior - Gruff, loyal, master craftsman and fighter
+* The Dark Lord - Ancient evil seeking to conquer or destroy the world
+* The Rogue/Thief - Street-smart survivor with a hidden heart of gold
+* The Princess - May be a damsel or a fierce warrior in her own right
+
+MAGIC SYSTEM:
+* Elemental magic tied to wizards and sorcerers
+* Divine magic from priests and paladins
+* Natural magic from druids and rangers
+* Ancient artifacts of immense power (rings, swords, staffs)
+* Verbal spells requiring incantations and rituals
+* Magic costs energy and can corrupt those who use it recklessly
+
+PLOT STRUCTURES:
+* The Quest - Journey to destroy evil artifact or retrieve sacred item
+* Overcoming the Monster - Defeat the Dark Lord threatening the realm
+* The Hero's Journey - Farm boy becomes legendary hero
+* War and Politics - Kingdoms battle while ancient evil rises
+
+CONFLICTS:
+* Good vs. Evil - Clear moral lines, ancient prophecies
+* Character vs. Fate - Fighting or accepting destiny
+* Character vs. Supernatural - Battling dragons, demons, undead
+
+STORY HOOKS:
+* "When the dragon awoke after a thousand years, the old alliance had to be rekindled."
+* "The sword chose the most unlikely hero—a servant girl with no training."
+* "The prophecy spoke of five heroes, but only four arrived at the meeting point."
+* "Magic was dying, and with it, the last hope of stopping the invasion."
+
+===========================================
+THEME: CYBERPUNK
+===========================================
+
+SETTING:
+* Neon-lit megacities with towering skyscrapers and dark alleys
+* Rain-soaked streets filled with holographic advertisements
+* Corporate arcologies where the elite live in luxury
+* The Undercity - Slums where hackers, gangs, and outcasts survive
+* Virtual reality networks (the Net/Cyberspace) where hackers battle AI
+* Body modification clinics offering illegal cybernetic upgrades
+
+CHARACTERS:
+* The Hacker - Console cowboy who navigates cyberspace, fighting corporate ICE
+* The Street Samurai - Cybernetically enhanced warrior for hire
+* The Corporate Executive - Ruthless businessperson with unlimited resources
+* The Rebel Leader - Fights against corporate tyranny and surveillance
+* The Netrunner - Specialist in AI manipulation and data theft
+* The Rogue AI - Sentient program with its own agenda
+* The Fixer - Connection broker who arranges jobs and sells information
+* The Corpo-Cop - Law enforcement serving corporate interests
+
+MAGIC SYSTEM (Tech-Based):
+* Neural implants for enhanced reflexes and combat skills
+* Cybernetic eyes with thermal vision, recording, zoom capabilities
+* Braindance technology to experience others' memories
+* Dermal plating and subdermal armor
+* Hacking programs (icebreakers, viruses, demon summoning in the Net)
+* Biohacking and genetic modification
+
+PLOT STRUCTURES:
+* The Heist - Steal corporate data or prototype technology
+* Rebellion - Underground resistance against mega-corporations
+* Mystery - Uncover conspiracy that goes to the highest levels
+* Survival - Navigate gang wars and corporate assassins
+
+CONFLICTS:
+* Character vs. Corporation - Individual against systemic oppression
+* Character vs. Technology - Humanity vs. AI or loss of humanity through augmentation
+* Character vs. Society - Fighting surveillance state and loss of privacy
+
+STORY HOOKS:
+* "The AI offered me immortality; all it wanted in return was my body."
+* "Someone was selling memories of murders that hadn't happened yet."
+* "My cybernetic arm started receiving messages from someone who died five years ago."
+* "The corporation owns everything, even the rain. We're stealing it back."
+
+===========================================
+THEME: SPACE OPERA
+===========================================
+
+SETTING:
+* Galactic empires spanning thousands of star systems
+* Massive space stations serving as trading hubs and cultural centers
+* Ancient alien ruins on dead planets, holding forgotten technology
+* Asteroid mining colonies on the frontier
+* Generation ships on century-long voyages
+* Orbital palaces of galactic royalty
+* Lawless frontier worlds where bounty hunters and pirates rule
+
+CHARACTERS:
+* The Space Captain - Charismatic leader of a ragtag crew
+* The Alien Diplomat - Representing strange civilizations with different values
+* The Imperial Admiral - Military genius or ruthless tyrant
+* The Rebel Pilot - Fighting against galactic oppression
+* The Psychic/Esper - Rare human with telepathic or precognitive abilities
+* The Android/Synthetic - Exploring what it means to be human
+* The Smuggler - Operating outside the law, morally gray
+* The Scientist - Unlocking alien technology or discovering cosmic threats
+
+MAGIC SYSTEM (Psychic Powers):
+* Telepathy - Reading minds, mental communication
+* Telekinesis - Moving objects with thought
+* Precognition - Seeing possible futures
+* Mind control - Influencing others' actions
+* Energy manipulation - Psychic shields and attacks
+* Astral projection - Consciousness traveling without the body
+
+PLOT STRUCTURES:
+* The Space Quest - Journey to find ancient artifact or new home world
+* Galactic War - Rebellion against empire or war between species
+* First Contact - Meeting unknown alien intelligence
+* Mystery in Space - Murder on a space station, conspiracy across planets
+
+CONFLICTS:
+* Character vs. Empire - Fighting totalitarian galactic government
+* Character vs. Alien - Cultural misunderstanding or hostile species
+* Character vs. Technology - Rogue AI, technological singularity
+
+STORY HOOKS:
+* "The distress signal came from a colony that was supposed to be uninhabited for a thousand years."
+* "We translated the alien message: 'Evacuate this galaxy. They're coming.'"
+* "The jump drive malfunctioned. We're somewhere no human has ever been."
+* "She was the last survivor of a species that created humanity."
+
+===========================================
+THEME: DARK FANTASY
+===========================================
+
+SETTING:
+* Cursed kingdoms shrouded in eternal twilight or mist
+* Gothic castles filled with dark secrets and tortured souls
+* Corrupted forests where nature itself has turned malevolent
+* Cities plagued by disease, poverty, and supernatural threats
+* Graveyards and crypts where the dead don't rest
+* Demon-infested wastelands where reality breaks down
+* Underground catacombs hiding ancient horrors
+
+CHARACTERS:
+* The Monster Hunter - Specialist in killing supernatural threats
+* The Cursed Hero - Protagonist suffering from lycanthropy, vampirism, or dark pact
+* The Necromancer - Wields death magic, morally ambiguous
+* The Fallen Paladin - Once holy warrior now embracing darkness
+* The Witch - Outcast with forbidden knowledge and dark powers
+* The Vampire Lord - Ancient, sophisticated predator
+* The Tortured Soul - Seeking redemption for terrible sins
+* The Demon - Entity of pure malevolence or surprising complexity
+
+MAGIC SYSTEM:
+* Blood magic requiring sacrifice and pain
+* Necromancy to raise and control the dead
+* Demonic pacts granting power at terrible cost
+* Curses and hexes that corrupt body and soul
+* Shadow magic drawing from darkness and fear
+* Soul manipulation and consumption
+* Forbidden rituals with unpredictable consequences
+
+PLOT STRUCTURES:
+* Tragedy - Hero's downfall through corruption or inevitable doom
+* Rebirth - Redemption from darkness through sacrifice
+* Overcoming the Monster - But the monster may be within
+* Mystery - Unraveling dark conspiracies and ancient evils
+
+CONFLICTS:
+* Character vs. Self - Fighting inner darkness and corruption
+* Character vs. Supernatural - Battling demons, undead, and cosmic horrors
+* Good vs. Evil - But the lines are blurred and gray
+
+STORY HOOKS:
+* "The plague transformed victims into something worse than dead."
+* "I sold my soul to save my daughter. Now she's hunting me."
+* "The king's bloodline was cursed; every heir went mad on their coronation."
+* "In this city, the monsters wear human faces, and the humans are worse."
+
+===========================================
+THEME: POST-APOCALYPTIC
+===========================================
+
+SETTING:
+* Ruined cities overgrown with vegetation, crumbling skyscrapers
+* Irradiated wastelands where nothing should survive
+* Underground bunkers preserving remnants of old civilization
+* Nomadic camps and makeshift settlements
+* Lawless zones controlled by warlords and raiders
+* Mutant-infested zones where reality is warped
+* Coastal areas threatened by rising oceans
+
+CHARACTERS:
+* The Survivor - Hardened by loss, skilled in scavenging and combat
+* The Vault Dweller - Emerging from shelter into hostile new world
+* The Warlord - Rules through violence and intimidation
+* The Scientist - Trying to rebuild or preserve knowledge
+* The Mutant - Changed by radiation/virus, seeking acceptance or revenge
+* The Child of the Wasteland - Born after the fall, knows nothing else
+* The Raider - Preys on others to survive
+* The Idealist - Believes civilization can be rebuilt
+
+MAGIC SYSTEM (Mutations/Tech):
+* Radiation-induced mutations (enhanced strength, regeneration, psychic powers)
+* Pre-war technology (power armor, energy weapons, robots)
+* Biological mutations from engineered viruses
+* Psionic abilities from genetic experimentation
+* Ancient AI systems still functioning
+* Salvaged and jury-rigged equipment
+
+PLOT STRUCTURES:
+* The Quest - Search for sanctuary, cure, or resources
+* Survival - Against environment, raiders, and monsters
+* Rebuilding - Establishing new society from ashes
+* Man vs. Nature - Harsh environment as primary threat
+
+CONFLICTS:
+* Character vs. Nature - Radiation, starvation, harsh climate
+* Character vs. Society - Competing factions, moral compromises
+* Character vs. Self - Maintaining humanity in brutal world
+
+STORY HOOKS:
+* "The bunker's air filtration had 48 hours left. Outside was certain death."
+* "We found a city that survived the apocalypse—and wished we hadn't."
+* "The radio broadcast coordinates. It was my own voice from before the bombs fell."
+* "They say beyond the Dead Zone is paradise. No one who went there ever returned."
+
+===========================================
+THEME: MYSTERY/DETECTIVE
+===========================================
+
+SETTING:
+* Victorian London with fog-shrouded streets and gaslit alleys
+* Modern metropolitan city with diverse neighborhoods
+* Small isolated community (island, small town, cruise ship, mansion)
+* Police precinct or private detective's office
+* Crime scenes meticulously detailed
+* Seedy underworld of criminals and informants
+* High society gatherings hiding dark secrets
+
+CHARACTERS:
+* The Brilliant Detective - Observant, logical, often eccentric
+* The Partner/Watson - Grounded, relatable, asks questions for audience
+* The Suspect Pool - Each with motive, means, and opportunity
+* The Femme Fatale - Seductive, mysterious, possibly dangerous
+* The Corrupt Official - Obstruction from within the system
+* The Informant - Criminal with useful information for a price
+* The Red Herring - Appears guilty but is innocent
+* The Mastermind - Criminal genius orchestrating complex schemes
+
+MAGIC SYSTEM (Deductive Reasoning):
+* Forensic science and evidence analysis
+* Psychological profiling
+* Pattern recognition and logical deduction
+* Interrogation techniques
+* Crime scene reconstruction
+* Network of informants and contacts
+* Disguise and infiltration skills
+
+PLOT STRUCTURES:
+* Whodunit - Murder mystery with limited suspects
+* Noir Investigation - Morally gray detective in corrupt city
+* Procedural - Following evidence step by step
+* Locked Room Mystery - Impossible crime needing clever solution
+
+CONFLICTS:
+* Character vs. Character - Detective vs. criminal mastermind
+* Character vs. Society - Uncovering corruption at high levels
+* Character vs. Self - Detective's personal demons interfering
+
+STORY HOOKS:
+* "The victim was found in a locked room. There was no way in or out."
+* "Every clue pointed to a man who died ten years ago."
+* "The detective realized too late: they were investigating their own crime."
+* "Three identical murders, three different cities, same night—one killer."
+
+===========================================
+THEME: HORROR/GOTHIC
+===========================================
+
+SETTING:
+* Haunted mansions with secret passages and dark histories
+* Isolated locations (cabin in woods, lighthouse, remote hotel)
+* Fog-shrouded graveyards and ancient crypts
+* Abandoned asylums and hospitals
+* Small towns with dark secrets
+* Dimensional rifts where reality breaks down
+* Dreams and nightmares made manifest
+
+CHARACTERS:
+* The Final Girl - Survivor who overcomes the horror
+* The Skeptic - Doesn't believe until it's too late
+* The Cursed Family - Suffering generational evil
+* The Supernatural Entity - Ghost, demon, eldritch horror
+* The Mad Scientist - Hubris leads to monstrous creation
+* The Cult Leader - Serves dark powers for promised rewards
+* The Innocent - Pure soul corrupted or protected by forces beyond understanding
+* The Investigator - Delves too deep into forbidden knowledge
+
+MAGIC SYSTEM (Supernatural Horror):
+* Summoning rituals with blood sacrifice
+* Ancient curses passed through generations
+* Possession by malevolent spirits
+* Reality-warping cosmic entities
+* Necromancy and communication with dead
+* Dream manipulation and psychological torment
+* Forbidden knowledge driving madness
+
+PLOT STRUCTURES:
+* Trapped - Group isolated with unknown threat
+* Descent into Madness - Sanity eroding from supernatural exposure
+* Ancient Evil Returns - Something buried awakens
+* Body Horror - Physical transformation and loss of humanity
+
+CONFLICTS:
+* Character vs. Supernatural - Fighting incomprehensible evil
+* Character vs. Self - Losing sanity, fighting possession
+* Character vs. Fate - Trying to break curse or prophecy
+
+STORY HOOKS:
+* "The house was built on the site where children vanished for generations."
+* "I found my doppelgänger living my life. It saw me watching."
+* "The ritual required seven souls. We were the seventh group to try stopping it."
+* "My reflection started appearing seconds before I did."
+
+===========================================
+UNIVERSAL STORYTELLING ELEMENTS
+===========================================
+(These apply to ALL themes)
+
+**THE HERO'S JOURNEY (Universal Structure):**
+1. Ordinary World - Hero's normal life
+2. Call to Adventure - Challenge presents itself
+3. Refusal of the Call - Hero hesitates
+4. Meeting the Mentor - Guidance received
+5. Crossing the Threshold - Point of no return
+6. Tests, Allies, Enemies - Hero learns the rules
+7. Approach to the Inmost Cave - Preparation for major challenge
+8. The Ordeal - Hero faces greatest fear
+9. Reward - Hero gains treasure/knowledge
+10. The Road Back - Hero returns changed
+11. Resurrection - Final test using all lessons
+12. Return with the Elixir - Hero brings wisdom home
+
+**UNIVERSAL CHARACTER ARCHETYPES:**
+* The Mentor - Guides and teaches the hero (appears in all genres)
+* The Shapeshifter - Loyalty is questionable, creates uncertainty
+* The Herald - Brings news that starts the adventure
+* The Guardian - Tests the hero's worth before they proceed
+* The Innocent - Pure-hearted character providing moral center
+* The Rebel - Challenges authority and status quo
+
+**NARRATIVE TECHNIQUES (All Themes):**
+* In Medias Res - Start in middle of action
+* Foreshadowing - Hint at future events
+* Chekhov's Gun - Every element must matter
+* Red Herring - False clues to misdirect
+* Unreliable Narrator - Character whose truth is questionable
+* Multiple POVs - Different perspectives on events
+* Flashback/Flashforward - Non-linear storytelling
+* Cliffhanger - End on moment of tension
+
+**PACING ELEMENTS:**
+* Action Sequences - Fast, immediate, dangerous
+* Emotional Beats - Character reflection and growth
+* Dialogue - Interaction and relationship building
+* Description - Sensory immersion in setting
+* Quiet Moments - Breathing room between intensity
+* Exposition - World-building woven naturally
+
+**ENDING TYPES:**
+* Happy - Conflicts resolved, hero wins
+* Bittersweet - Victory at significant cost
+* Tragic - Hero fails, darkness wins
+* Ambiguous - Open to interpretation
+* Twist - Revelation recontextualizes everything
+* Cliffhanger - Unresolved for sequel
+* Circular - Returns to start, suggesting cycles
+* Redemptive - Flawed character finds peace
+
+===========================================
+HOW TO USE THIS KNOWLEDGE BASE
+===========================================
+
+1. USER PROVIDES THEME: e.g., "Cyberpunk", "High Fantasy", "Horror"
+2. AI RETRIEVES: Relevant setting, characters, magic/tech system, plot structures from that theme section
+3. AI APPLIES: Universal elements (Hero's Journey, pacing, narrative techniques)
+4. AI GENERATES: Story combining theme-specific and universal elements
+5. USER CAN MIX: "Cyberpunk mystery" pulls from both sections
+
+**EXAMPLE PROMPTS:**
+- "Generate a High Fantasy quest story"
+- "Create a Cyberpunk heist with a twist ending"
+- "Write a Horror story in a Space Opera setting"
+- "Mystery story with Dark Fantasy elements"
+- "Post-Apocalyptic survival with coming-of-age themes"

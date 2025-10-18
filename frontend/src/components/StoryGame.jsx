@@ -1,4 +1,5 @@
 import {useState, useEffect} from 'react';
+import "./StoryGame.css"
 
 function StoryGame({story, onNewStory}) {
     const [currentNodeId, setCurrentNodeId] = useState(null);

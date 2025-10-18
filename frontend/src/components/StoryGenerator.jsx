@@ -4,7 +4,7 @@ import axios from "axios";
 import ThemeInput from "./ThemeInput.jsx";
 import LoadingStatus from "./LoadingStatus.jsx";
 import {API_BASE_URL} from "../util.js";
-
+import "./StoryGenerator.css"
 
 function StoryGenerator() {
     const navigate = useNavigate()
