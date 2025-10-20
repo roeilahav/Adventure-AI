@@ -1,12 +1,13 @@
 from sqlalchemy.orm import Session
 
-from langchain_openai import ChatOpenAI
+from langchain_huggingface import HuggingFaceEndpoint
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import PydanticOutputParser
 
 from core.prompts import STORY_PROMPT
 from models.story import Story, StoryNode
 from core.models import StoryLLMResponse, StoryNodeLLM
+from core.rag_pipeline import rag_db
 from dotenv import load_dotenv
 import os
 
@@ -16,18 +17,32 @@ class StoryGenerator:
 
     @classmethod
     def _get_llm(cls):
-        openai_api_key = os.getenv("CHOREO_OPENAI_CONNECTION_OPENAI_API_KEY")
-        serviceurl = os.getenv("CHOREO_OPENAI_CONNECTION_SERVICEURL")
+        huggingface_api_token = os.getenv("HUGGINGFACEHUB_API_TOKEN")
 
-        if openai_api_key and serviceurl:
-            return ChatOpenAI(model="gpt-4o-mini", api_key=openai_api_key, base_url=serviceurl)
+        if not huggingface_api_token:
+            raise ValueError("HUGGINGFACEHUB_API_TOKEN is not set in the environment variables.")
 
-        return ChatOpenAI(model="gpt-4o-mini")
+        return HuggingFaceEndpoint(
+            repo_id="mistralai/Mistral-7B-Instruct-v0.2",
+            huggingfacehub_api_token=huggingface_api_token,
+            temperature=0.7,
+            max_new_tokens=1024,
+            top_k=50,
+            top_p=0.95,
+        )
 
     @classmethod
     def generate_story(cls, db: Session, session_id: str, theme: str = "fantasy")-> Story:
         llm = cls._get_llm()
         story_parser = PydanticOutputParser(pydantic_object=StoryLLMResponse)
+
+        rag_prompt = ""
+        if rag_db:
+            docs = rag_db.similarity_search(theme)
+            if docs:
+                rag_prompt = "Incorporate the following themes and ideas into your story:\n\n"
+                for doc in docs:
+                    rag_prompt += f"- {doc.page_content}\n"
 
         prompt = ChatPromptTemplate.from_messages([
             (
@@ -36,7 +51,7 @@ class StoryGenerator:
             ),
             (
                 "human",
-                f"Create the story with this theme: {theme}"
+                f"{rag_prompt}\n\nCreate the story with this theme: {theme}"
             )
         ]).partial(format_instructions=story_parser.get_format_instructions())
 
